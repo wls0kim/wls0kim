@@ -16,7 +16,7 @@
 
 | 저장소 | 내용 | 방법 | 관련 성과 |
 |---|---|---|---|
-| [hr-dashboard](https://github.com/wls0kim/hr-dashboard) | 공무원 연구의 설문과 리뷰 분석을 한 화면으로 모은 인사 대시보드 | 공직생활실태조사(2022~2025) 가중치 적용 집계, 설문 영역과 리뷰 토픽(STM) 연결 | [대시보드 보기](https://wls0kim.github.io/hr-dashboard/), 아래 공무원 연구 4개 저장소와 같은 자료 |
+| [hr-dashboard](https://github.com/wls0kim/hr-dashboard) | 공무원 연구의 설문과 리뷰 분석을 한 화면으로 모은 인사 대시보드 | 공직생활실태조사(2022~2025) 가중치 적용 집계, 설문 영역과 리뷰 토픽(STM) 연결 | [대시보드 보기](https://wls0kim.github.io/hr-dashboard/) |
 | [public-sector-topic-modeling](https://github.com/wls0kim/public-sector-topic-modeling) | 온라인 리뷰로 본 공무원의 공직 장단점 인식 | 구조적 토픽 모델링(STM), 공변량 분석 | 한국인사행정학회보(2024) 1저자, 석사학위논문 |
 | [public-sector-turnover-ml](https://github.com/wls0kim/public-sector-turnover-ml) | MZ세대 공무원의 이직의도 예측 | caret 모형 비교, PyCaret, RuleFit | 사회과학연구논총(2025), 산조학회 우수 학술 논문상 |
 | [public-sector-turnover-shap](https://github.com/wls0kim/public-sector-turnover-shap) | SHAP으로 본 이직의도의 심리적 메커니즘 | 랜덤 포레스트, SHAP | 한국심리측정평가학회(2025) 구두 발표 |
